@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/10845998/i-forgot-the-password-i-entered-during-postgres-installation
